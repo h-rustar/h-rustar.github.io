@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for the Mainframe Server Backup personal rclone application.">
+  <title>Privacy Policy — Mainframe Server Backup</title>
+  <style>
+    body { max-width: 46rem; margin: 4rem auto; padding: 0 1.25rem; font: 1.05rem/1.65 system-ui, sans-serif; color: #202124; background: #fff; }
+    h1, h2 { line-height: 1.25; } h2 { margin-top: 2rem; font-size: 1.25rem; } a { color: #0b57d0; } .date { color: #5f6368; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mainframe Server Backup Privacy Policy</h1>
+    <p class="date">Last updated: December 14, 2026</p>
+
+    <h2>Overview</h2>
+    <p>Mainframe Server Backup is a private, single-user application operated by its owner on a personal Unraid server. It uses rclone to store encrypted backup copies in the owner's Google Drive. It is not a public service and does not offer accounts to other users.</p>
+
+    <h2>Google Drive data accessed</h2>
+    <p>The application requests the Google Drive <code>https://www.googleapis.com/auth/drive.file</code> scope. This permits access only to specific Google Drive files created by the application. It does not grant access to unrelated files in the user's Google Drive.</p>
+    <p>To perform backup operations, the application processes the content and metadata—such as encrypted filenames, sizes, and modification times—of the backup files it creates. It also stores OAuth authentication tokens supplied by Google.</p>
+
+    <h2>How data is used</h2>
+    <p>Data is used solely to upload, list, verify, download, retain, and delete the application's own backup copies as directed by the owner. The application does not use Google user data for advertising, profiling, training, sale, or any unrelated purpose.</p>
+
+    <h2>Storage and protection</h2>
+    <p>Backup contents, filenames, and directory names are encrypted on the owner's server before upload using rclone's encryption backend. Google stores the resulting encrypted backup files. OAuth tokens and the rclone configuration remain on the owner's server. Recovery credentials are kept separately under the owner's control.</p>
+
+    <h2>Sharing and processors</h2>
+    <p>No backup data or Google user data is sold or shared with third parties, except that encrypted backup data and associated request metadata are transmitted to Google to provide the requested storage service. This website contains no analytics, advertising, trackers, or cookies.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Backup copies are retained according to the owner's configured retention policy. Older copies may be deleted automatically, and the owner may delete application-created files directly from Google Drive. The application does not retain a separate copy on this website.</p>
+
+    <h2>Your control</h2>
+    <p>The owner may revoke the application's Google Drive permission through their Google Account security settings. Revoking access stops future cloud operations but does not delete previously uploaded encrypted files.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this personal application can be directed through the <a href="https://github.com/h-rustar">owner's GitHub profile</a> or the support email shown in the Google authorization screen.</p>
+
+    <p><a href="index.html">Return to the homepage</a></p>
+  </main>
+</body>
+</html>
